@@ -1,0 +1,46 @@
+{
+  "i1": {
+    "labels_A": 9,
+    "labels_B": 13,
+    "shared": 0,
+    "disjoint": true
+  },
+  "i2": {
+    "A": {
+      "commitment": 24,
+      "error": 24,
+      "recognition": 24,
+      "confession": 24,
+      "approval": 24,
+      "release": 24,
+      "restoration": 24,
+      "return": 56
+    },
+    "B": {
+      "commitment": 24,
+      "error": 24,
+      "recognition": 24,
+      "confession": 24,
+      "approval": 24,
+      "release": 24,
+      "restoration": 24,
+      "return": 56
+    }
+  },
+  "i4": {
+    "A": {
+      "release_requires_approval": true,
+      "confession_requires_recognition": true,
+      "record_has_a_channel": true,
+      "baseline_releases": true
+    },
+    "B": {
+      "release_requires_approval": true,
+      "confession_requires_recognition": true,
+      "record_has_a_channel": true,
+      "baseline_releases": true
+    }
+  },
+  "verdict": "PASS",
+  "emergence_verdict": "unassigned"
+}

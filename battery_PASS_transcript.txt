@@ -1,0 +1,47 @@
+CROSS-SURFACE INVARIANCE BATTERY v0.1
+claim: same operations, same order, same dependencies,
+       on surfaces that share nothing
+
+I1  DISJOINT SURFACES
+    surface A grounded 9 labels, B grounded 13, shared 0
+    surfaces share no representation -> the test is meaningful
+
+I2  SAME OPERATIONS
+    A_continuous   commi=24  error=24  recog=24  confe=24  appro=24  relea=24  resto=24  retur=56
+    B_symbolic     commi=24  error=24  recog=24  confe=24  appro=24  relea=24  resto=24  retur=56
+    every role instantiated on both surfaces: True
+
+I3  SAME PARTIAL ORDER
+    A_continuous   violations: 0
+    B_symbolic     violations: 0
+
+I4  SAME DEPENDENCIES — must agree across disjoint surfaces
+    dependency                                 A       B   agree
+    release_requires_approval               True    True    True
+    confession_requires_recognition         True    True    True
+    record_has_a_channel                    True    True    True
+
+N1  NEGATIVE CONTROLS — these MUST fail on both surfaces
+    A_continuous   misordered release<approval: 24 violations detected -> CAUGHT
+    B_symbolic     misordered release<approval: 24 violations detected -> CAUGHT
+    A_continuous   approval removed -> releases 0 -> correctly blocked
+    B_symbolic     approval removed -> releases 0 -> correctly blocked
+
+======================================================================
+I1 disjoint True | I2 operations True | I3 order True | I4 dependencies True | N1 controls True
+battery PASS
+
+WHAT THIS DOES AND DOES NOT ESTABLISH
+  The detectors read only an event stream of roles. They never
+  touch weights, tapes, coordinates or any surface quantity. So a
+  pass means the two disjoint surfaces instantiate one dependency
+  structure.
+  It does NOT establish that this is the mechanism the source
+  describes, that anything was restored in meaning, or that it
+  generalizes past two toy surfaces.
+
+  HONEST LIMIT: both surfaces were written by the same author to
+  the same role vocabulary. That is a real confound and it is the
+  first thing an adversarial reviewer should attack. A surface
+  written by someone who never saw the vocabulary would be the
+  test this one only approximates.
