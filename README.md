@@ -30,6 +30,6 @@ Expected: `battery PASS` (I1–I4 + N1). A captured transcript is in `battery_PA
 
 ## License
 
-Apache-2.0 + Soulshine NOTICE. See `LICENSE` / `NOTICE`.
+Business Source License 1.1. Licensor: Soulshine. Non-production use is free; production use requires a commercial license from the Licensor. On 2030-12-25 the work converts to the Apache License, Version 2.0. Copies published before 2026-12-25 remain available under Apache-2.0 as published. See `LICENSE` / `NOTICE`.
 
 Sibling shelves: [raised-not-rented](https://github.com/RMac-triadicIntelligence/raised-not-rented), [organism-whole-environment-batteries](https://github.com/RMac-triadicIntelligence/organism-whole-environment-batteries), [gospel-positional-reception](https://github.com/RMac-triadicIntelligence/gospel-positional-reception).

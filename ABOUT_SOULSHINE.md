@@ -42,8 +42,10 @@ nonprofit. Licensing that work commercially is a funding mechanism for the
 charitable purpose above — the same principle as the festival model, applied to
 a different kind of work.
 
-The technical work in this repository is licensed under the Apache License,
-Version 2.0. See `LICENSE` and `NOTICE`.
+The technical work in this repository is licensed under the Business Source
+License 1.1: free for non-production use, including full independent
+verification of every claim, with production use requiring a commercial
+license. See `LICENSE` and `NOTICE`.
 
 ## Founder
 
